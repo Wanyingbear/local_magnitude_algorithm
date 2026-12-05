@@ -1,0 +1,407 @@
+[
+  {
+    "rcsb_id": "3SED",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3SED_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "LPTAQEVQGLMARYIELVDVGDIEAIVQMYADDATVEDPFGQPPIHGREQIAAFYRQGLGGGKVRACLTGPVRASHNGCGAMPFRVEMVWNGQPCALDVIDVARFDEHGRIQTMQAYWSEVNLSV"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3SEB",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3SEB_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "ESQPDPKPDELHKSSKFTGLMENMKVLYDDNHVSAINVKSIDQFLYFDLIYSIKDTKLGNYDNVRVEFKNKDLADKYKDKYVDVFGANYYYQCYFSKKTNDINSHQTDKRKTCMYGGVTEHNGNQLDKYRSITVRVFEDGKNLLSFDVQTNKKKVTAQELDYLTRHYLVKNKKLYEFNNSPYETGYIKFIENENSFWYDMMPAPGDKFDQSKYLMMYNDNKMVDSKDVKIEVYLTTKK"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3SD2",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3SD2_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GANSNDIHLLKDSRSNPMGIPIQPTYEKCAILSNILNVSFGRAKDYAIITVTNKATGEIVHSKTYHNTSIVMIDMSSCEKGEYTIHIILNDCLLEGTFTVQ"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3S0A",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3S0A_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECILKNFNILDKNNVFKPQGIKAVMELLIDENSVKQLVSDCSTISEENPHLKASKLVQCVSKYKTMKSVDFL"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3RZY",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3RZY_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "QQMGRGSMCDAFVGTWKLVSSENFDDYMKEVGVGFATRKVAGMAKPNMIISVNGDVITIKSESTFKNTEISFILGQEFDEVTADDRKVKSTITLDGGVLVHVQKWDGKSTTIKRKREDDKLVVECVMKGVTSTRVYERA"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3RY0",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3RY0_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "PLIRVTLLEGRSPQEVAALGEALTAAAHETLGTPVEAVRVIVEETPPERWFVGGRSVAERRASPS"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3RQ9",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3RQ9_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MNLKPQTLMVAIQCVAARTRELDAQLQNDDPQNAAELEQLLVGYDLAADDLKNAYEQALGQYSGLPPYDRLIEEPASLEHHHHHH"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3R87",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3R87_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GSMSKIYHHPVQIYYEDTDHSGVVYHPNFLKYFERAREHVIDSDKLATLWNDHGLGFAVYKANMIFQDGVEFAEICDIRTSFTLDGKYKTLWRQEVWRPGASRAAVIGDIEMVCLDKEKRLQPVPADILASMMAD"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3R6D",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3R6D_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "SNAMYKYITILGAAGQIAQKLTATLLTYTDMHITLYGRQLKTRIPPEIIDHERVTVIEGSFQNPGKLEQAVTNAEVVFVGAMESGSDMASIVKALSRKNIRRVIGVSMAGLSGEFPVALEKWTFDNLPISYVQGERQARNVLRESNLNYTILRLTWLYNDPEKTDYELIPEGAQFNDAQVSREAVVKAIFDILHAADETPFHRTSIGVGEPGTHYDKPSFH"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3QPA",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3QPA_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GRTTRDDLINGNSASCADVIFIYARGSTETGNLGTLGPSIASNLESAFGKDGVWIQGVGGAYRATLGDNALPRGTSSAAIREMLGLFQQANTKCPDATLIAGGYXQGAALAAASIEDLDSAIRDKIAGTVLFGYTKNLQNRGRIPNYPADRTKVFCNTGDLVCTGSLIVAAPHLAYGPDARGPAPEFLIEKVRAVRG"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3QDS",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3QDS_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "XTYSITLRVFQRNPGRGFFSIVEKTVFHYANGGTWSEAKGTHTLTMGGSGTSGVLRFMSDKGELITVAVGVHNYKRWCDVVTGLKPEETALVINPQYYNNGPRAYTREKQLAEYNVTSVVGTRFEVKYTVVEGNNLEANVIFS"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3Q6L",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3Q6L_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MGSSHHHHHHSSGLVPRGSHMCDAFVGTWKLVSSENFDDYMKEVGVGFATRKVAGMAKPNMIISVNGDVITIKSESTFKNTEISFILGQEFDEVTADDRKVKSTITLDGGVLVHVQKWDGKSTTIKRKREDDKLVVECVMKGVTSTRVYERA"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3Q2X",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3Q2X_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "NKGAII"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PZZ",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PZZ_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GAIIGL"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PZ9",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PZ9_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MGSSHHHHHHSSGLVPRGSHMLNGKEFRFIGSNNYYMHYKSNRMIDSVLESARDMGIKVLRIWGFLDGESYCRDKNTYMHPEPGVFGVPEGISNAQNGFERLDYTIAKAKELGIKLIIVLVNNWDDFGGMNQYVRWFGGTHHDDFYRDERIKEEYKKYVSFLINHVNVYTGVPYREEPTIMAWELANELRCETDKSGNTLVEWVKEMSSYIKSLDPNHLVAVGDEGFFSNYEGFKPYGGEAEWAYNGWSGVDWKKLLSIETVDFGTFHLYPSHWGVSPENYAQWGAKWIEDHIKIAKEIGKPVVLEEYGIPKSAPVNRTAIYRLWNDLVYDLGGDGAMFWMLAGIGEGSDRDERGYYPDYDGFRIVNDDSPEAELIREYAKLF"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PVE",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PVE_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "SLENAGSRPFLADFNGFSYLELKGLHTFERDLGEKMALEMVFLARGPSGLLLYNGQKTDGKGDFVSLALHNRHLEFRYDLGKGAAIIRSKEPIALGTWVRVFLERNGRKGALQVGDGPRVLGESPVPHTMLNLKEPLYVGGAPDFSKLARGAAVASGFDGAIQLVSLRGHQLLTQEHVLRAVDVAPFAG"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PTL",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PTL_2",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "KGEADALSLD"
+        }
+      },
+      {
+        "rcsb_id": "3PTL_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "AAQTNAPWGLARISSTSPGTSTYYYDESAGQGSCVYVIDTGIEASHPEFEGRAQMVKTYYYSSRDGNGHGTHCAGTVGSRTYGVAKKTQLFGVKVLDDNGSGQYSTIIAGMDFVASDKNNRNCPKGVVASLSLGGGYSSSVNSAAARLQSSGVMVAVAAGNNNADARNYSPASEPSVCTVGASDRYDRRSSFSNYGSVLDIFGPGTSILSTWIGGSTRSISGTSMATPHVAGLAAYLMTLGKTTAASACRYIADTANKGDLSNIPFGTVNLLAYNNYQA"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PSM",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PSM_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "KTCENLADTFRGPCFTDGSCDDHCKNKEHLIKGRCRDDFRCWCTRNC"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PKV",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PKV_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MGSDKIHHHHHHSSGENLYFQGHMTSIKQLTLYTAELDRMLAFYTNMLGAQHVHEQADAFTIQLGVSQIQFRAAADGTKPFYHIAINIAANHFQEGKAWLSGFGELLTENDEDQAYFPFFNAYSCYVEDPSGNIIELISRQQAAPVLDKPFSADQLLSIGEINITTSDVEQAATRLKQAELPVKLDQIEPAGLNFIGDQDLFLLLGPPGRRWLFSERVAVIYPLQMELDNGVSLAITETGELVILEHHHHHH"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PIW",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PIW_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GKPTNCIMRRKHVKTAYSLLESMGGIFPRECLKENVRITFPKYALQSNNSNQKTGVAKAVYKIMDHIDVLFANDSYPEAWNKRKVDNFQNIVYRLTKENKCIMRMRAQGTVDDFPARDDALKSYFNKLATLLRNKDNSFCAWEVVRHELLGVLSDIIQPKL"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PID",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PID_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MGSSHHHHHHSSGLVPRGSHMASMTGGQQMGRGSEFMKITISGTGYVGLSNGVLIAQNHEVVALDIVQAKVDMLNQKISPIVDKEIQEYLAEKPLNFRATTDKHDAYRNADYVIIATPTDYDPKTNYFNTSTVEAVIRDVTEINPNAVMIIKSTIPVGFTRDIKERLGIDNVIFSPEFLREGRALYDNLHPSRIVIGERSARAERFADLLKEGAIKQDIPTLFTDSTEAEAIKLFANTYLALRVAYFNELDSYAESQGLNSKQIIEGVCLDPRIGNHYNNPSFGYGGYCLPKDTKQLLANYESVPNNIIAAIVDANRTRKDFIADSILARKPKVVGVYRLIMKSGSDNFRASSIQGIMKRIKAKGIPVIIYEPVMQEDEFFNSRVVRDLNAFKQEADVIISNRMAEELADVADKVYTRDLFGNDLEHHHHHH"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PES",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PES_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "SNAMLAEFEDRVAGIPCLIVVTYWEPYVPAKVSGPPEYCYPAEGGCGEWEVRDRRGRPAPWLERKLTEAERERIDQAVFDRMEGR"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3PD7",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3PD7_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GHMEAQSEKEEAPKPLHKVVVCVSKKLSKKQSELNGIAASLGADYRRSFDETVTHFIYQGRPNDTNREYKSVKERGVHIVSEHWLLDCAQECKHLPESLYPHTYNGS"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3P6J",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3P6J_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "HHHHHHFNLPPGNYKKGDTHIQFQISPEGNGEVLLKSTETGQYLRINPDGTVDGTRDRSDTHIQFQISPEGNGEVLLKSTETGQYLRINPDGTVDGTRDRSDTHIQFQISPEGNGEVLLKSTETGQYLRINPDGTVDGTRDR"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3OQY",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3OQY_2",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "SSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV"
+        }
+      },
+      {
+        "rcsb_id": "3OQY_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "KETAAAKFERQHMDS"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3OBQ",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3OBQ_2",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "PTPSAPVPL"
+        }
+      },
+      {
+        "rcsb_id": "3OBQ_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GAMGSAVSESQLKKMVSKYKYRDLTVRETVNVITLYKDLKPVLDSYGTGSRELMNLTGTIPVPYRGNTYNIPICLWLLDTYPYNPPICFVKPTSSMTIKTGKHVDANGKIYLPYLHEWKHPQSDLLGLIQVMIVVFGDEPPVFSRP"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3O5P",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3O5P_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3O0P",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3O0P_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "GSFTESNNQTQDFERAAKKLSQKEINRRMALAQAYNDSLNNVHLEDPYEKKRIQKGIAEYARMLEVSEKIGIISVPKIGQKLPIFAGSSQEVLSKGAGHLEGTSLPIGGNSTHTVITAHSGIPDKELFSNLKKLKKGDKFYIQNIKETIAYQVDQIKVVTPDNFSDLLVVPGHDYATLLTCTPIMVNTHRLLVRGHRIPYKGPIDEKLIKDGHLNT"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3NZL",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3NZL_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MGHHHHHHSHMLPPEQWSHTTVRNALKDLLKDMNQSSLAKECPLSQSMISSIVNSTYYANVSAAKCQEFGRWYKHFKKTKDMM"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3NVG",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3NVG_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MIHFGN"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3NPV",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3NPV_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "MTDLKASSLRALKLMHLATANDDDTDEKVIALCHQAKTPVGTTDAIYIYPRFIPIARKTLKEQGTPEIRIWTSTNFPHGNDDIDIALAETRAAIAYGADGVAVVFPYRALMAGNEQVGFDLVKACKEACAAANVLLSVIIETGELKDEALIRKASEISIKAGADHIVTSTGKVAVGATPESARIMMEVIRDMGVEKTVGFIPAGGVRTAEDAQKYLAIADELFGADWADARHYAFGASSLLASLLKALGHGDGKSASSYGSLE"
+        }
+      }
+    ]
+  },
+  {
+    "rcsb_id": "3NGG",
+    "polymer_entities": [
+      {
+        "rcsb_id": "3NGG_1",
+        "entity_poly": {
+          "type": "polypeptide(L)",
+          "pdbx_seq_one_letter_code_can": "KDRPKKPGLCPPRPQKPCVKECKNDDSCPGQQKCCNYGCKDECRDPIFVG"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "alphas": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6
+  ],
+  "powers": [
+    1,
+    2
+  ],
+  "local_k": 50,
+  "xyz_hash": "7861d23105a492f7420dce81d3d55daf457203b9ffa44bb2490c40d322f9a117",
+  "groups_hash": "8cd2e500bc2e40d9d42bc5f3645a6a65fdb2cfbdeffdc3ceab96ff5efcdd543a",
+  "row_hash": "7e600ac078fdc1d91c76de00f656b853133821e77c640d66d45cbc0d3217b161",
+  "local49_hash": "5ca19c42e9c4a96a38cbf3fac0082886d1536b1479263722593d422e62cd3d48",
+  "file_hash": "58106b7fba053f677f929d945697dedaf0f8d8d321a9cbbb231d37212ff855d9",
+  "rows": 74527,
+  "proteins": 345,
+  "full_neighborhood_proteins": 35,
+  "max_short_difference_vs_float32_local": 2.97995851328281e-08,
+  "max_absolute_solve_residual": 6.661338147750939e-15
+}

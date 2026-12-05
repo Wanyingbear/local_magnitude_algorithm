@@ -1,0 +1,68 @@
+{
+  "banks": {
+    "alpha_0.1_0.6": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "alpha_0.3_0.8": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ]
+  },
+  "k": 50,
+  "powers": [
+    1,
+    2
+  ],
+  "seed": 0,
+  "trees": 1000,
+  "models": {
+    "RF": {
+      "n_estimators": 1000,
+      "random_state": 0,
+      "max_depth": 8,
+      "min_samples_split": 4,
+      "min_samples_leaf": 2,
+      "max_features": 1.0,
+      "n_jobs": 1
+    },
+    "GBDT": {
+      "n_estimators": 1000,
+      "random_state": 0,
+      "max_depth": 7,
+      "min_samples_split": 5,
+      "min_samples_leaf": 1,
+      "learning_rate": 0.002,
+      "subsample": 0.8,
+      "max_features": "sqrt"
+    }
+  },
+  "task2_data_sha256": "32f080b41596bb3831ad5a205dd08f47e4e9ffe6e93d0bcee6c794e2f822d9d3",
+  "dataset_metadata_sha256": "e11c4b778e881baf03ebef3138133a8ca1002ee15f410d273ca3218b4698986e",
+  "task1_rows_sha256": "e107540740953b8b02e1921b52c078e7d62aa34a41f689763af070cde017c9ae",
+  "feature_hashes": {
+    "alpha_0.1_0.6/task1/local": "0b600b8e06fe6b10848ef4f28acd744e24549b8a152407eaf7e18573fad109ee",
+    "alpha_0.1_0.6/task2/local": "26b38dd8ac032558c8e7fbf5d8220dc368b493e50759d313f27f153da77fb7fd",
+    "alpha_0.3_0.8/task1/local": "7308c07c53079a0ea730272aa1fbeaaf3b7c9dadfdbd9707c02179977a26b660"
+  },
+  "task1_rows": 78403,
+  "task1_proteins": 364,
+  "task2_rows": 74527,
+  "task2_proteins": 345,
+  "distinct_coordinate_sets": 429,
+  "full_neighborhood_proteins": 40,
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2"
+  }
+}

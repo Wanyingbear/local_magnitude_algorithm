@@ -1,0 +1,58 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "cohort_lock_sha256": "420c3682b6a44ee01ffe7bf2b4525c6426c390f299194324777fd5a836703d49",
+  "pilot_training_sha256": "05ce957391b52a55687221ddfd6eca7ea0deec54d92b165d199c8b0eda6af2d2",
+  "seed_zero_predictions_sha256": "dc18295d4fcb9a665a40c8bb97006396b6ff30fc461509d5dd362a676fc8c990",
+  "extension_protocol_sha256": "2a55ad2906b189ead5838d942cbdcd3d0760472e8e050bc4b4108f0a19616c88",
+  "train_bank_sha256": {
+    "Local": "2fc67cab548519cb8e7e6eba21a747674fefdbb3a5261fa5cb84d54598d25712",
+    "Global": "47a8ddc3f338725f5c60f9b8278c2bb8d2140f450734986e8b778072aa72e1c6"
+  },
+  "evaluation_bank_sha256": {
+    "Local": "d4b31d4706ceeb0df3a2595ec12cdb4540bd0de75132178b614d048a8dba48a5",
+    "Global": "dd3b4d84cce5f4b53382b8b1b536d6785b07783a9ee28ba0a7635bb7a47ec65c"
+  },
+  "training_proteins": 345,
+  "training_rows": 74527,
+  "test_proteins": 20,
+  "test_rows": 4613,
+  "training_mean": 16.900819702926455,
+  "settings_seed_zero": {
+    "RF": {
+      "n_estimators": 1000,
+      "random_state": 0,
+      "max_depth": 8,
+      "min_samples_split": 4,
+      "min_samples_leaf": 2,
+      "max_features": 1.0,
+      "n_jobs": 1
+    },
+    "GBDT": {
+      "n_estimators": 1000,
+      "random_state": 0,
+      "max_depth": 7,
+      "min_samples_split": 5,
+      "min_samples_leaf": 1,
+      "learning_rate": 0.002,
+      "subsample": 0.8,
+      "max_features": "sqrt"
+    }
+  },
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2"
+  }
+}

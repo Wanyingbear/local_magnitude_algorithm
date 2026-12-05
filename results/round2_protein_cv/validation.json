@@ -1,0 +1,85 @@
+{
+  "complete": true,
+  "cases": [
+    "aux37",
+    "global12",
+    "local12",
+    "global49",
+    "local_low"
+  ],
+  "models": [
+    "RF",
+    "GBDT"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rows": 74527,
+  "proteins": 345,
+  "verified_folds": 1000,
+  "input_signatures": {
+    "aux37": {
+      "features_float32": "5b6db9831123310743102569415354e7c87da6d5e608b041121fb918fb147167",
+      "target": "d14fc738e4a09acdd671a4ae5a0ddc5752725ee0d790e8c417175b28b1c89b96",
+      "groups": "8cd2e500bc2e40d9d42bc5f3645a6a65fdb2cfbdeffdc3ceab96ff5efcdd543a",
+      "rows": "7e600ac078fdc1d91c76de00f656b853133821e77c640d66d45cbc0d3217b161"
+    },
+    "global12": {
+      "features_float32": "47a8ddc3f338725f5c60f9b8278c2bb8d2140f450734986e8b778072aa72e1c6",
+      "target": "d14fc738e4a09acdd671a4ae5a0ddc5752725ee0d790e8c417175b28b1c89b96",
+      "groups": "8cd2e500bc2e40d9d42bc5f3645a6a65fdb2cfbdeffdc3ceab96ff5efcdd543a",
+      "rows": "7e600ac078fdc1d91c76de00f656b853133821e77c640d66d45cbc0d3217b161"
+    },
+    "local12": {
+      "features_float32": "2fc67cab548519cb8e7e6eba21a747674fefdbb3a5261fa5cb84d54598d25712",
+      "target": "d14fc738e4a09acdd671a4ae5a0ddc5752725ee0d790e8c417175b28b1c89b96",
+      "groups": "8cd2e500bc2e40d9d42bc5f3645a6a65fdb2cfbdeffdc3ceab96ff5efcdd543a",
+      "rows": "7e600ac078fdc1d91c76de00f656b853133821e77c640d66d45cbc0d3217b161"
+    },
+    "global49": {
+      "features_float32": "b798dfb48ab931548e8ab02924cb151b1727454e1377131054832cf5bcf62b27",
+      "target": "d14fc738e4a09acdd671a4ae5a0ddc5752725ee0d790e8c417175b28b1c89b96",
+      "groups": "8cd2e500bc2e40d9d42bc5f3645a6a65fdb2cfbdeffdc3ceab96ff5efcdd543a",
+      "rows": "7e600ac078fdc1d91c76de00f656b853133821e77c640d66d45cbc0d3217b161"
+    },
+    "local_low": {
+      "features_float32": "5ca19c42e9c4a96a38cbf3fac0082886d1536b1479263722593d422e62cd3d48",
+      "target": "d14fc738e4a09acdd671a4ae5a0ddc5752725ee0d790e8c417175b28b1c89b96",
+      "groups": "8cd2e500bc2e40d9d42bc5f3645a6a65fdb2cfbdeffdc3ceab96ff5efcdd543a",
+      "rows": "7e600ac078fdc1d91c76de00f656b853133821e77c640d66d45cbc0d3217b161"
+    }
+  },
+  "fold_assignment_hashes": {
+    "0": "1052a2b2d3282e78cd3ead839a03fcaef0fc19ebeae6befca5a684a6dc97056c",
+    "1": "9eead39b0fff2ba9a0848345f03dd69211a10b719a1f42ca48d1ad5fd7460cd5",
+    "2": "a7a23ebbda1ca19a17efb8945ceed333096a743397eeba7efa2bda5ecbef8c2e",
+    "3": "5ed824792ad223a7adb8e08ee8c3d1427f3d4a26c9328752989b599c84bde517",
+    "4": "87580f5bd97d0e0cdcfffcd906596927b9468e814f862bf3d7967db40a83f892",
+    "5": "f6ce634de1e8067dd7eba14b9ad6843c32c2764ef3bd8d251cf3c6353dbc0c3e",
+    "6": "caeb0d4a7b2be123ac08ca62b9864702ab56f872ce10448af5ee6a2e1e7715d6",
+    "7": "d0d81fcdf006975f707ae4c192d44f7fd1963fadf2419087e43b4092a7bdd914",
+    "8": "f47f37728d13c0ddefcbf414430678ff23cb42b3206e23dfcd165c40baf430d9",
+    "9": "32db9c3dd738dab8b3b945ffa9729ded955f2549db169429fe5f1b51e5137f61"
+  },
+  "training_environment": {
+    "arch": "AMD64",
+    "numpy": "2.3.5",
+    "os": "Windows",
+    "python": "3.13.9",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2"
+  },
+  "bootstrap_seed": 2026,
+  "bootstrap_replicates": 10000,
+  "bootstrap_unit": "protein, synchronized across seeds and models",
+  "bootstrap_target": "mean across seeds of the mean of ten test-fold PCCs, conditional on saved fits"
+}

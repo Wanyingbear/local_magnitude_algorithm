@@ -1,0 +1,67 @@
+rank,pdb,decision
+1,7HAK,absent or shared RCSB 30% entity cluster
+2,9FFC,selected
+3,9RET,pairwise sequence identity and coverage
+4,7IHK,selected
+5,7HZE,selected
+6,9BP8,pairwise sequence identity and coverage
+7,7IFD,absent or shared RCSB 30% entity cluster
+8,7IDC,selected
+9,9LMV,selected
+10,7IFW,absent or shared RCSB 30% entity cluster
+11,9BTK,selected
+12,9IQC,selected
+13,8XUG,pairwise sequence identity and coverage
+14,7IH1,absent or shared RCSB 30% entity cluster
+15,9FLJ,pairwise sequence identity and coverage
+16,9DYZ,absent or shared RCSB 30% entity cluster
+17,9LS8,pairwise sequence identity and coverage
+18,7IH5,absent or shared RCSB 30% entity cluster
+19,9GTW,sequence length cannot meet coverage and size criteria
+20,9AWL,selected
+21,9LPV,"release, diffraction method or resolution"
+22,9JLV,retained C-alpha count or sequence coverage
+23,9KU2,retained C-alpha count or sequence coverage
+24,8X4M,retained C-alpha count or sequence coverage
+25,7HAB,absent or shared RCSB 30% entity cluster
+26,9GLO,selected
+27,9L33,pairwise sequence identity and coverage
+28,9KUQ,pairwise sequence identity and coverage
+29,7IK2,selected
+30,9H70,retained C-alpha count or sequence coverage
+31,9ORX,pairwise sequence identity and coverage
+32,9LFJ,retained C-alpha count or sequence coverage
+33,9BZG,pairwise sequence identity and coverage
+34,9GLM,absent or shared RCSB 30% entity cluster
+35,9GVD,sequence length cannot meet coverage and size criteria
+36,9J8K,selected
+37,7HJS,selected
+38,7HY7,absent or shared RCSB 30% entity cluster
+39,9GBM,sequence length cannot meet coverage and size criteria
+40,9QY1,selected
+41,9FS0,selected
+42,7IG2,absent or shared RCSB 30% entity cluster
+43,9JLH,selected
+44,7I5B,absent or shared RCSB 30% entity cluster
+45,9X56,selected
+46,9C72,pairwise sequence identity and coverage
+47,9G38,pairwise sequence identity and coverage
+48,7HB4,absent or shared RCSB 30% entity cluster
+49,9FPH,sequence length cannot meet coverage and size criteria
+50,8Z45,sequence length cannot meet coverage and size criteria
+51,8ZNU,pairwise sequence identity and coverage
+52,7HBG,absent or shared RCSB 30% entity cluster
+53,9AZU,selected
+54,8XT5,selected
+55,9LT5,pairwise sequence identity and coverage
+56,9IYM,sequence length cannot meet coverage and size criteria
+57,9H0X,absent or shared RCSB 30% entity cluster
+58,8YYG,sequence length cannot meet coverage and size criteria
+59,9H04,pairwise sequence identity and coverage
+60,9E38,sequence length cannot meet coverage and size criteria
+61,8WN6,retained C-alpha count or sequence coverage
+62,9NBJ,pairwise sequence identity and coverage
+63,8ZVD,retained C-alpha count or sequence coverage
+64,9EKN,sequence length cannot meet coverage and size criteria
+65,9HJW,selected
+66,9GH1,selected

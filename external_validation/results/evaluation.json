@@ -1,0 +1,17 @@
+{
+  "scored_utc": "2026-12-05T09:09:54.123362+00:00",
+  "total_sites": 4613,
+  "scored_sites": 4613,
+  "excluded_missing_or_nonpositive": 0,
+  "proteins": 20,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 2025,
+  "training_seed": 0,
+  "sha256": {
+    "prediction_lock.json": "d1d9a726ae3680ebdfe81b04af87fba3af6e7bd68469c6c44fecd37a8dd08cb0",
+    "scored_residues.csv.gz": "41c2953b7ccc023019865f1ea5ae88bf3f12edfebfc64fca070b201c77d51bdc",
+    "per_protein.csv": "440f7fd94fa0fb4f4471d1e18e04ce3a96e040e157b8eee13af4903098260d02",
+    "summary.csv": "11170af2a7b66de7bfc34cb460060f43c64b163072e42159b370127feab265e6",
+    "paired.csv": "0d7cb17ab78bad698b367ffb90c0508f22f95d0662f362ac3a689293fd0a8924"
+  }
+}

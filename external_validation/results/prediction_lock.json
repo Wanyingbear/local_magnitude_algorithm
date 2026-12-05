@@ -1,0 +1,8 @@
+{
+  "written_utc": "2026-12-05T09:06:11.221104+00:00",
+  "rows": 4613,
+  "proteins": 20,
+  "predictions_sha256": "dc18295d4fcb9a665a40c8bb97006396b6ff30fc461509d5dd362a676fc8c990",
+  "cohort_sha256": "420c3682b6a44ee01ffe7bf2b4525c6426c390f299194324777fd5a836703d49",
+  "training_sha256": "05ce957391b52a55687221ddfd6eca7ea0deec54d92b165d199c8b0eda6af2d2"
+}

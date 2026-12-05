@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "checked_fold_metrics": 14600,
+  "seed_runs": 120,
+  "proteins": 345,
+  "rows": 74527,
+  "source_environment": [
+    {
+      "arch": "x86_64",
+      "numpy": "2.3.5",
+      "os": "Linux",
+      "python": "3.13.18",
+      "scipy": "1.16.3",
+      "sklearn": "1.7.2"
+    }
+  ],
+  "source_files": {
+    "validation.json": "82796ae32373b5882e20372d67c6f4f819469d242ad20207614731bbb9c0143d",
+    "by_seed.csv": "2c00c9a43db3782e92eeb1ed8b13d42650f3d6cfff3d3d08511572cf167b0b60",
+    "fold_metrics.csv": "be66ee8f7916ed81b35c34834f0bd5098b4b8f2d578d82163aaa60e4d649992a",
+    "per_protein.csv": "54943c959927ba193bda4526d4d0f9a73a0883d603a7aabfd80d4c02c7a37371",
+    "metrics_mean_sd.csv": "dda604be78cbcc19482e639a10a92d2dda4cb3d085def10dda4b9d9d2f5cecb6"
+  }
+}

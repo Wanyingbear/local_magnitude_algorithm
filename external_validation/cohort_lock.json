@@ -1,0 +1,35 @@
+{
+  "locked_utc": "2026-12-05T09:05:17.232605+00:00",
+  "candidate_ids": 2506,
+  "inspected": 66,
+  "retained": 20,
+  "development_ids": 364,
+  "frozen_model_manifest_sha256": "05ce957391b52a55687221ddfd6eca7ea0deec54d92b165d199c8b0eda6af2d2",
+  "reference_protein_entities": 390,
+  "reference_unique_sequences": 387,
+  "reference_entities_in_clusters": 370,
+  "cluster_source": "https://cdn.rcsb.org/resources/sequence/clusters/clusters-by-entity-30.txt",
+  "cluster_sha256": "aa07eee9c3047cd4b2d20e9516ecb583a8612324d9b90c59610238d1eae02f73",
+  "query_sha256": "3c330c207715d00d09a780a6a5159c38b2571e70de1be2ca2674f3991152a03b",
+  "reference_batch_sha256": {
+    "batch_000.json": "940b15f7084701b2c6cda2b5733fe0a3bee39c5888e314f26f7284fdc5ff6a11",
+    "batch_032.json": "230914e7f953364dda45d1167f6a6aa066ee373a460d8c90dc95f546d61c08d7",
+    "batch_064.json": "dbeb33c0569590413dac0ec56ccf1b5613222c0188bce0fe6a8f3de629db26c3",
+    "batch_096.json": "19c6b493809e8bf85edae07efd6c51a84524805fef0a813ae0aacb0bbc24e0e7",
+    "batch_128.json": "b66e6538f9e442f545720db7f1e53febb0c29277ca4248cf6b50f5c00173176d",
+    "batch_160.json": "f2770e2126b75e2182dcc73e8a14aa3e476c631690b0f36530b33467a758f2b9",
+    "batch_192.json": "d363f119c71a6366182775a2a4411bacaf163edaa80207809a5ad3ca79528c5d",
+    "batch_224.json": "7b5ca6389f6d8be634eb9687a8247a2f21cb7c209c149b4355d76f4bfe527102",
+    "batch_256.json": "eb75f43e4e238594216babff03653130e8afc00d397d7ae4108ae7bf72240e13",
+    "batch_288.json": "467566ab53ae7e15781d1528f56008c2d7a11d6ef19eb698e60d4dc64eb5173e",
+    "batch_320.json": "b802ca0a6e4120dc5e5b21a48e640ace88bbda4ae1fdb00a404c37935c3aa269",
+    "batch_352.json": "77ddc976d6259a5d8ae05f7ec5189c682124593dd51db5188d7415c99ea529d3"
+  },
+  "input_sha256": {
+    "protocol.md": "3255e389cd05561780d9bb7e0010459511933a916f073b719c26be2aff48500c",
+    "cohort.csv": "acb71d5b5f15577132611b30d851b61fa54448624855b79fabe5a71dda6f93ae",
+    "test_sites.csv.gz": "3898b44f05e1bb3bdf68b8cbb1969a1731a1624e492cceeaf2ff45945a1d1f65",
+    "selection_log.csv": "67e5311749115062b8e1d62a6f459d735b5eb2fc6a8984a3578ca9deaca23a42",
+    "sequence_audit.csv.gz": "959779f4f01ccf972ecde86d79e9eedd1dc68102876dc4b7f6100de81c4dd70c"
+  }
+}
